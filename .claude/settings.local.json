@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(/c/Users/35496/AppData/Local/Programs/Python/Python314/python.exe *)",
+      "WebSearch",
+      "Skill(compact-now)",
+      "Read(//c/ProgramData/SolidWorks/**)",
+      "Read(//d/Program Files/**)",
+      "Read(//d/Program Files/SOLIDWORKS Corp222/**)",
+      "Read(//d/Program Files/SOLIDWORKS Corp222/SOLIDWORKS/lang//**)",
+      "Bash(taskkill /f /im SLDWORKS.exe)",
+      "Bash(tasklist /fi \"IMAGENAME eq SLDWORKS.exe\")",
+      "Bash(powershell.exe -Command \"Get-Process -Name SLDWORKS -ErrorAction SilentlyContinue | Select-Object Id, ProcessName\")",
+      "Bash(powershell.exe *)",
+      "Bash(grep -v '~\\\\$')"
+    ]
+  }
+}

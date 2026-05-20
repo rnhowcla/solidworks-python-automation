@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+.pytest_cache/
+*.so
+
+# Node
+node_modules/
+package-lock.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# SolidWorks temp files (~$ prefix)
+output/~$*
+~$*
+
+# Output / generated
+output/*.SLDPRT
+output/*.SLDASM
+output/*.SLDDRW
+output/*.pdf
+output/*.dwg
+output/*.bmp
+output/*.png
+output/*.json
+output/*.jpg
+
+# Session / credentials
+*_session.json
+browser_profile/
+.env
+
+# OS
+Thumbs.db
+.DS_Store
